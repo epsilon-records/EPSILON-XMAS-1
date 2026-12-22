@@ -12,12 +12,12 @@ ngspice -b blink.cir > "$out/simulation.txt"
 for name in Noel Solstice; do
  board=$name.kicad_pcb
  layers=F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts
- opts=()
+ opts=(--all-track-errors)
  if [[ $name = Noel ]]; then
    layers=$layers,In1.Cu,In2.Cu,F.Paste
-   opts=(--schematic-parity)
+   opts+=(--schematic-parity)
  fi
- kicad-cli pcb drc --all-track-errors --exit-code-violations "${opts[@]}" -o "$out/$name-drc.txt" "$board"
+ kicad-cli pcb drc --exit-code-violations "${opts[@]}" -o "$out/$name-drc.txt" "$board"
  fab=$out/$name-B
  mkdir "$fab"
  kicad-cli pcb export gerbers --no-protel-ext -l "$layers" -o "$fab/" "$board"
