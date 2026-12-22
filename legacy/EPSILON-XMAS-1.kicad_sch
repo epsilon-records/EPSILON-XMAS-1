@@ -174,7 +174,7 @@
 				)
 			)
 		)
-		(symbol "Seattle_Synths:C_Polarized"
+		(symbol "EPSILON:C_Polarized"
 			(pin_numbers hide)
 			(pin_names
 				(offset 0.254)
@@ -332,7 +332,7 @@
 				)
 			)
 		)
-		(symbol "Seattle_Synths:EURO_PWR_2x5"
+		(symbol "EPSILON:EURO_PWR_2x5"
 			(pin_names
 				(offset 1.016)
 			)
@@ -576,7 +576,7 @@
 				)
 			)
 		)
-		(symbol "Seattle_Synths:R"
+		(symbol "EPSILON:R"
 			(pin_numbers hide)
 			(pin_names
 				(offset 0)
@@ -2687,7 +2687,7 @@
 		(uuid "eb3db2b1-1bbe-4211-a5dc-584b8f96f4f3")
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 162.56 138.43 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2712,7 +2712,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 162.56 140.208 90)
 			(effects
 				(font
@@ -2746,7 +2746,7 @@
 			(uuid "8f80a207-bdea-4787-b6e8-c6921d80933d")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R22")
 					(unit 1)
@@ -2780,7 +2780,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 127 77.47 0)
 			(effects
 				(font
@@ -2814,7 +2814,7 @@
 			(uuid "8ed3d293-b501-421b-9743-70e33900afc4")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D5")
 					(unit 1)
@@ -2823,7 +2823,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:C_Polarized")
+		(lib_id "EPSILON:C_Polarized")
 		(at 27.94 151.13 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2847,7 +2847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "EPSILON:CP_Radial_D5.0mm_P2.50mm"
 			(at 24.13 152.0952 0)
 			(effects
 				(font
@@ -2881,7 +2881,7 @@
 			(uuid "e08252e7-76b3-4e1a-bda6-e6048ecd9998")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "C3")
 					(unit 1)
@@ -2890,7 +2890,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 162.56 128.27 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2915,7 +2915,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 162.56 130.048 90)
 			(effects
 				(font
@@ -2949,7 +2949,7 @@
 			(uuid "3ee0fd04-1bf3-4e62-a8e8-d170902ebdd4")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R21")
 					(unit 1)
@@ -2958,7 +2958,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 162.56 97.79 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2983,7 +2983,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 162.56 99.568 90)
 			(effects
 				(font
@@ -3017,7 +3017,7 @@
 			(uuid "533a8a50-7c6d-4bb7-9e37-aadd509ec0b2")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R18")
 					(unit 1)
@@ -3026,7 +3026,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:C_Polarized")
+		(lib_id "EPSILON:C_Polarized")
 		(at 81.28 121.92 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3050,7 +3050,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "EPSILON:CP_Radial_D5.0mm_P2.50mm"
 			(at 85.09 120.9548 0)
 			(effects
 				(font
@@ -3118,7 +3118,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 127 138.43 0)
 			(effects
 				(font
@@ -3152,7 +3152,7 @@
 			(uuid "c0364a86-9772-4e12-9aeb-368cc5bade73")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D11")
 					(unit 1)
@@ -3186,7 +3186,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 173.99 77.47 0)
 			(effects
 				(font
@@ -3220,7 +3220,7 @@
 			(uuid "1fe5ee26-13ce-4ce4-9960-c7bc05349ff9")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D16")
 					(unit 1)
@@ -3229,7 +3229,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 76.2 104.14 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3255,7 +3255,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 74.422 104.14 90)
 			(effects
 				(font
@@ -3323,7 +3323,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 173.99 57.15 0)
 			(effects
 				(font
@@ -3357,7 +3357,7 @@
 			(uuid "675c0148-669d-46f1-83da-7cadbc4fd2a8")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D14")
 					(unit 1)
@@ -3366,7 +3366,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 162.56 77.47 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3391,7 +3391,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 162.56 79.248 90)
 			(effects
 				(font
@@ -3425,7 +3425,7 @@
 			(uuid "bf8f61c5-2b9a-42d2-b911-4cb2c8432ea4")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R16")
 					(unit 1)
@@ -3459,7 +3459,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 173.99 128.27 0)
 			(effects
 				(font
@@ -3493,7 +3493,7 @@
 			(uuid "5c0a0d09-43f0-4677-a3aa-add0344c95fe")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D21")
 					(unit 1)
@@ -3502,7 +3502,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 162.56 67.31 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3527,7 +3527,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 162.56 69.088 90)
 			(effects
 				(font
@@ -3561,7 +3561,7 @@
 			(uuid "d9c73df2-932a-45ff-803f-c8f210fca497")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R15")
 					(unit 1)
@@ -3570,7 +3570,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 162.56 57.15 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3595,7 +3595,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 162.56 58.928 90)
 			(effects
 				(font
@@ -3629,7 +3629,7 @@
 			(uuid "91cd5afb-2dfe-43bd-87e8-4bca97c5351b")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R14")
 					(unit 1)
@@ -3663,7 +3663,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 127 57.15 0)
 			(effects
 				(font
@@ -3697,7 +3697,7 @@
 			(uuid "21ffc2e1-ab62-47f5-949e-0de926deb39b")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D3")
 					(unit 1)
@@ -3706,7 +3706,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 115.57 97.79 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3731,7 +3731,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 115.57 99.568 90)
 			(effects
 				(font
@@ -3765,7 +3765,7 @@
 			(uuid "681baad0-088f-4b41-8674-6344f38187bc")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R7")
 					(unit 1)
@@ -3774,7 +3774,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:C_Polarized")
+		(lib_id "EPSILON:C_Polarized")
 		(at 81.28 161.29 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3798,7 +3798,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "EPSILON:CP_Radial_D5.0mm_P2.50mm"
 			(at 85.09 160.3248 0)
 			(effects
 				(font
@@ -3832,7 +3832,7 @@
 			(uuid "77102a5c-6fe7-40fa-9c70-1f4627e06a6c")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "C4")
 					(unit 1)
@@ -3866,7 +3866,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 127 35.56 0)
 			(effects
 				(font
@@ -3909,7 +3909,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 162.56 107.95 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3934,7 +3934,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 162.56 109.728 90)
 			(effects
 				(font
@@ -3968,7 +3968,7 @@
 			(uuid "7b15d29f-64cd-4bad-bd3e-fbd64a886d37")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R19")
 					(unit 1)
@@ -4002,7 +4002,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 127 46.99 0)
 			(effects
 				(font
@@ -4036,7 +4036,7 @@
 			(uuid "4566be75-c547-46bf-8c2d-1c38eb6332ec")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D2")
 					(unit 1)
@@ -4070,7 +4070,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 127 97.79 0)
 			(effects
 				(font
@@ -4104,7 +4104,7 @@
 			(uuid "ecbcbf2b-578c-4fda-a96d-a3b8244bf600")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D7")
 					(unit 1)
@@ -4113,7 +4113,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 86.36 111.76 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4137,7 +4137,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 86.36 113.538 90)
 			(effects
 				(font
@@ -4180,7 +4180,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 115.57 128.27 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4205,7 +4205,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 115.57 130.048 90)
 			(effects
 				(font
@@ -4239,7 +4239,7 @@
 			(uuid "9528d4de-ce08-410d-882e-f79c57b31a35")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R10")
 					(unit 1)
@@ -4248,7 +4248,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 115.57 118.11 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4273,7 +4273,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 115.57 119.888 90)
 			(effects
 				(font
@@ -4307,7 +4307,7 @@
 			(uuid "bb1c15ec-cd1f-4ce7-b363-88650c72582c")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R9")
 					(unit 1)
@@ -4341,7 +4341,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 127 87.63 0)
 			(effects
 				(font
@@ -4375,7 +4375,7 @@
 			(uuid "5fc04271-7c49-494f-92c6-896b749a931c")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D6")
 					(unit 1)
@@ -4384,7 +4384,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 115.57 35.56 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4409,7 +4409,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 115.57 37.338 90)
 			(effects
 				(font
@@ -4540,7 +4540,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 115.57 67.31 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4565,7 +4565,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 115.57 69.088 90)
 			(effects
 				(font
@@ -4599,7 +4599,7 @@
 			(uuid "fcbb1156-265d-4910-ab98-198cd982f643")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R4")
 					(unit 1)
@@ -4633,7 +4633,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 127 128.27 0)
 			(effects
 				(font
@@ -4667,7 +4667,7 @@
 			(uuid "3495b080-ba11-4fc6-9f32-ea8ed701a50b")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D10")
 					(unit 1)
@@ -4676,7 +4676,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 162.56 148.59 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4700,7 +4700,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 162.56 150.368 90)
 			(effects
 				(font
@@ -4734,7 +4734,7 @@
 			(uuid "0c67f06e-b5c3-4174-91af-695655efcd4b")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R27")
 					(unit 1)
@@ -4768,7 +4768,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 173.99 46.99 0)
 			(effects
 				(font
@@ -4802,7 +4802,7 @@
 			(uuid "0638334b-7ee7-4e05-9152-73db7ecd2570")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D13")
 					(unit 1)
@@ -4811,7 +4811,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 115.57 138.43 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4836,7 +4836,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 115.57 140.208 90)
 			(effects
 				(font
@@ -4870,7 +4870,7 @@
 			(uuid "7de6bfd7-4fb7-41f1-8280-85cc0aaeda38")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R11")
 					(unit 1)
@@ -4879,7 +4879,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 115.57 46.99 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4904,7 +4904,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 115.57 48.768 90)
 			(effects
 				(font
@@ -4938,7 +4938,7 @@
 			(uuid "5a013d37-c5f2-493d-9841-74ad41a9db91")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R2")
 					(unit 1)
@@ -4947,7 +4947,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 162.56 87.63 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4972,7 +4972,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 162.56 89.408 90)
 			(effects
 				(font
@@ -5006,7 +5006,7 @@
 			(uuid "c8ce3141-bda9-4096-ae62-f4b714919920")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R17")
 					(unit 1)
@@ -5015,7 +5015,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:C_Polarized")
+		(lib_id "EPSILON:C_Polarized")
 		(at 27.94 111.76 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5039,7 +5039,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "EPSILON:CP_Radial_D5.0mm_P2.50mm"
 			(at 24.13 112.7252 0)
 			(effects
 				(font
@@ -5107,7 +5107,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 173.99 138.43 0)
 			(effects
 				(font
@@ -5141,7 +5141,7 @@
 			(uuid "2b46b3a9-9b96-4976-9bfa-40ef98315ccc")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D22")
 					(unit 1)
@@ -5175,7 +5175,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 173.99 87.63 0)
 			(effects
 				(font
@@ -5209,7 +5209,7 @@
 			(uuid "9423ac4d-8a3a-4461-8b54-d51dd5143c55")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D17")
 					(unit 1)
@@ -5243,7 +5243,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 173.99 118.11 0)
 			(effects
 				(font
@@ -5277,7 +5277,7 @@
 			(uuid "23891f93-af0e-4165-8984-a7c23c05c94a")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D20")
 					(unit 1)
@@ -5286,7 +5286,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 115.57 87.63 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5311,7 +5311,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 115.57 89.408 90)
 			(effects
 				(font
@@ -5345,7 +5345,7 @@
 			(uuid "50ff1f2f-aaa4-4360-b8ec-b867a255dffc")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R6")
 					(unit 1)
@@ -5354,7 +5354,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 76.2 143.51 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5380,7 +5380,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 74.422 143.51 90)
 			(effects
 				(font
@@ -5414,7 +5414,7 @@
 			(uuid "fc97b3df-a590-4cc4-8260-9fe1356815e6")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R25")
 					(unit 1)
@@ -5423,7 +5423,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 162.56 46.99 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5448,7 +5448,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 162.56 48.768 90)
 			(effects
 				(font
@@ -5482,7 +5482,7 @@
 			(uuid "f2d80ba8-8191-4b98-ad2f-0b42aaeea3a1")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R13")
 					(unit 1)
@@ -5491,7 +5491,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 115.57 107.95 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5516,7 +5516,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 115.57 109.728 90)
 			(effects
 				(font
@@ -5550,7 +5550,7 @@
 			(uuid "3af86eee-59c2-4f86-9ff0-491738fbe222")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R8")
 					(unit 1)
@@ -5584,7 +5584,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 127 67.31 0)
 			(effects
 				(font
@@ -5618,7 +5618,7 @@
 			(uuid "3ae93bbb-61fd-4ec8-bbff-fe1319b04675")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D4")
 					(unit 1)
@@ -5706,7 +5706,7 @@
 			(uuid "0ced9650-4e7f-46cd-a5bc-6f48da80eff5")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "U2")
 					(unit 1)
@@ -5715,7 +5715,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 86.36 151.13 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5739,7 +5739,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 86.36 152.908 90)
 			(effects
 				(font
@@ -5773,7 +5773,7 @@
 			(uuid "d74734bb-9f16-46d8-b9d5-a0468892ad3d")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R26")
 					(unit 1)
@@ -5807,7 +5807,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 173.99 97.79 0)
 			(effects
 				(font
@@ -5841,7 +5841,7 @@
 			(uuid "7760fe21-258c-480e-9fb5-42e4e6716427")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D18")
 					(unit 1)
@@ -5850,7 +5850,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 162.56 35.56 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5875,7 +5875,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 162.56 37.338 90)
 			(effects
 				(font
@@ -5909,7 +5909,7 @@
 			(uuid "7810edd4-a612-4019-b6fc-00177eebcb27")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R12")
 					(unit 1)
@@ -5943,7 +5943,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 173.99 35.56 0)
 			(effects
 				(font
@@ -5977,7 +5977,7 @@
 			(uuid "d240cc0c-5975-425c-b84a-439c71f8bddf")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D12")
 					(unit 1)
@@ -6011,7 +6011,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 173.99 67.31 0)
 			(effects
 				(font
@@ -6045,7 +6045,7 @@
 			(uuid "58486b16-6b61-454c-a199-8efecc241aee")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D15")
 					(unit 1)
@@ -6079,7 +6079,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 127 107.95 0)
 			(effects
 				(font
@@ -6113,7 +6113,7 @@
 			(uuid "18780664-d2cb-43af-a6f7-168e60505ab2")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D8")
 					(unit 1)
@@ -6147,7 +6147,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 127 118.11 0)
 			(effects
 				(font
@@ -6181,7 +6181,7 @@
 			(uuid "8fbbf28a-1407-4c17-b636-efbe7ca6ef64")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D9")
 					(unit 1)
@@ -6190,7 +6190,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:EURO_PWR_2x5")
+		(lib_id "EPSILON:EURO_PWR_2x5")
 		(at 52.07 74.93 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6215,7 +6215,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:PinHeader_2x05_P2.54mm_Vertical"
+		(property "Footprint" "EPSILON:PinHeader_2x05_P2.54mm_Vertical"
 			(at 52.07 74.93 0)
 			(effects
 				(font
@@ -6305,7 +6305,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 173.99 148.59 0)
 			(effects
 				(font
@@ -6339,7 +6339,7 @@
 			(uuid "44a1f51a-07ff-484f-bb2b-0a48170434a0")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D23")
 					(unit 1)
@@ -6348,7 +6348,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 162.56 118.11 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6373,7 +6373,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 162.56 119.888 90)
 			(effects
 				(font
@@ -6407,7 +6407,7 @@
 			(uuid "55dac5e4-abde-406d-90f7-00e130464770")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R20")
 					(unit 1)
@@ -6416,7 +6416,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 115.57 77.47 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6441,7 +6441,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 115.57 79.248 90)
 			(effects
 				(font
@@ -6475,7 +6475,7 @@
 			(uuid "ce8b9a24-85e1-451b-8990-9165f9bc0e06")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R5")
 					(unit 1)
@@ -6484,7 +6484,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seattle_Synths:R")
+		(lib_id "EPSILON:R")
 		(at 115.57 57.15 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6509,7 +6509,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 115.57 58.928 90)
 			(effects
 				(font
@@ -6543,7 +6543,7 @@
 			(uuid "bb1eb449-731b-4ecf-a99a-5b33c15a69ab")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "R3")
 					(unit 1)
@@ -6577,7 +6577,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 173.99 107.95 0)
 			(effects
 				(font
@@ -6611,7 +6611,7 @@
 			(uuid "27e2017e-d5a5-407e-8ca8-2bf90cc379cf")
 		)
 		(instances
-			(project "SS-XMAS"
+			(project "EPSILON-XMAS-1"
 				(path "/f3828118-7246-4771-89ad-92978bfed462"
 					(reference "D19")
 					(unit 1)

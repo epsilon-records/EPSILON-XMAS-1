@@ -68,11 +68,11 @@ for ref,(v,k,x,y,N,X,Y,dx,dy,u) in parts.items():
    sch+=f'(wire(pts(xy {xx:.3f} {yy:.3f})(xy {xx+20.32:.3f} {yy:.3f}))(stroke(width 0)(type default)))'
    xx+=10.16
   sch+=f'(label "{a}" (at {xx:.3f} {yy:.3f} {180 if l else 0})(effects(font(size 1 1))(justify {"right" if l else "left"} bottom)))\n'
-for x,y,s in [(95,17,'EPSILON   /   XMAS     B     •     POWER'),(273,17,'01    SNOW     /     11'),(367,17,'02    PINE     /     12'),(95,62,'01    SNOW    •    0.28 Hz'),(95,155,'02    PINE    •    0.28 Hz'),(48,55,'J1    1+2  RED STRIPE    /    NEG isolated'),(98,255,'D1-D11    SNOW     •     D12-D23    PINE     •     K to switched return'),(98,262,'Fit J1 on rear.    Front view    K left    •    A right.'),(98,269,'R31 feeds D23.    R32 bleeds VLED.    RAW is +12 V.')]:
+for x,y,s in [(95,17,'EPSILON-XMAS-1     B     •     POWER'),(273,17,'01    SNOW     /     11'),(367,17,'02    PINE     /     12'),(95,62,'01    SNOW    •    0.28 Hz'),(95,155,'02    PINE    •    0.28 Hz'),(48,55,'J1    1+2  RED STRIPE    /    NEG isolated'),(98,255,'D1-D11    SNOW     •     D12-D23    PINE     •     K to switched return'),(98,262,'Fit J1 on rear.    Front view    K left    •    A right.'),(98,269,'R31 feeds D23.    R32 bleeds VLED.    RAW is +12 V.')]:
  sch+=f'(text "{s}" (at {x} {y} 0){fx(1.7)})'
 write('X.kicad_sym','(kicad_symbol_lib(version 20241209)(generator "kicad_symbol_editor")'+lib.replace('"X:','"')+')')
 for n,path in [('sym','X.kicad_sym'),('fp','X.pretty')]:write(n+'-lib-table','('+n+'_lib_table(version 7)(lib(name "X")(type "KiCad")(uri "${KIPRJMOD}/'+path+'")(options "")(descr "")))')
-write('Noel.kicad_sch',f'(kicad_sch(version 20250114)(generator "eeschema")(uuid {root})(paper "A3")(title_block(title "EPSILON XMAS")(rev "B"))(lib_symbols {lib}){sch}(sheet_instances(path "/"(page "1"))))')
+write('Noel.kicad_sch',f'(kicad_sch(version 20250114)(generator "eeschema")(uuid {root})(paper "A3")(title_block(title "EPSILON-XMAS-1")(rev "B"))(lib_symbols {lib}){sch}(sheet_instances(path "/"(page "1"))))')
 import pcbnew as p
 mm=p.FromMM
 def pt(x,y):return p.VECTOR2I(mm(80+x),mm(30+y))
@@ -80,7 +80,7 @@ F,B=p.F_Cu,p.B_Cu
 def new(panel=False):
  global board
  board=p.BOARD()
- title=p.TITLE_BLOCK();title.SetTitle('EPSILON XMAS / '+('Solstice' if panel else 'Noel'));title.SetRevision('B');board.SetTitleBlock(title)
+ title=p.TITLE_BLOCK();title.SetTitle('EPSILON-XMAS-1 / '+('Solstice' if panel else 'Noel'));title.SetRevision('B');board.SetTitleBlock(title)
  if not panel:board.SetCopperLayerCount(4)
  a,b,c,d=(0,0,40.3,128.5) if panel else (1,9,39.3,120.5)
  s=p.PCB_SHAPE(board);s.SetShape(p.SHAPE_T_RECT);s.SetStart(pt(a,b));s.SetEnd(pt(c,d));s.SetWidth(mm(.05));s.SetLayer(p.Edge_Cuts);board.Add(s)
@@ -111,7 +111,7 @@ for ref,(v,k,x,y,N,X,Y,dx,dy,u) in parts.items():
  board.Add(f)
  if k=='LED':line((x-2.55,y-1),(x-2.55,y+1))
  if k in ['SO8','FET','SMA']:line((x+pads[k][0][0]-.3,y+pads[k][0][1]-(1.4 if k=='SMA' else .75)),(x+pads[k][0][0]+.3,y+pads[k][0][1]-(1.4 if k=='SMA' else .75)),.3)
-text(20,28,'RED STRIPE   -12',1,True);line((14,22.7),(26,22.7),.6,p.B_SilkS);text(16,21,'1',1,True);text(26,11,'+12',1,True);text(20,55,'EPSILON XMAS   /   B',1,True)
+text(20,28,'RED STRIPE   -12',1,True);line((14,22.7),(26,22.7),.6,p.B_SilkS);text(16,21,'1',1,True);text(26,11,'+12',1,True);text(20,55,'EPSILON-XMAS-1   /   B',1,True)
 from heapq import heappush,heappop
 from collections import defaultdict
 # quarter-mm routing grid
