@@ -1,0 +1,1 @@
+(footprint "SMA"(version 20241229)(generator "pcbnew")(layer "F.Cu")(attr smd)(pad "1" smd rect(at -2.2 0)(size 2 2)(layers "F.Cu" "F.Paste" "F.Mask"))(pad "2" smd rect(at 2.2 0)(size 2 2)(layers "F.Cu" "F.Paste" "F.Mask")))

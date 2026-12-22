@@ -1,0 +1,34 @@
+EPSILON XMAS B nominal behavioral timer and equivalent parallel LED branches
+Vbus raw 0 12
+D24 raw v rect
+.model rect D(Is=10n Rs=.25 N=1.6)
+C7 v 0 4.7u
+R32 v 0 4.7k
+.subckt bank v rc out drain 0 params: count=11
+Rtop v dis 49.9k
+Rbottom dis rc 2.55meg
+Ctime rc 0 1u
+Cdec v 0 100n
+* Hysteretic discharge switch, normalized thirds of local rail
+Bnorm norm 0 V=V(rc)/max(V(v),1)
+Sdis dis 0 norm 0 timer OFF
+.model timer SW(Ron=50 Roff=1e12 Vt=.5 Vh=.16666667)
+Bout out 0 V=V(dis)>.5 ? V(v) : 0
+Rgate out gate 10k
+Rpd gate 0 1meg
+Cg gate 0 60p
+Sfet drain 0 gate 0 mos
+.model mos SW(Ron=7.5 Roff=1e10 Vt=3 Vh=.1)
+Rload v anode {4700/count}
+Dled anode drain red area={count}
+.model red D(Is=1e-18 N=2)
+.ends
+X1 v t1 o1 d1 0 bank count=11
+X2 v t2 o2 d2 0 bank count=12
+.tran 1m 16 uic
+.meas tran period TRIG v(o1) VAL=5 RISE=2 TARG v(o1) VAL=5 RISE=3
+.meas tran high TRIG v(o2) VAL=5 RISE=2 TARG v(o2) VAL=5 FALL=3
+.meas tran peak MAX par('-i(Vbus)') FROM=1 TO=15
+.meas tran onload FIND par('-i(Vbus)') AT=1
+.meas tran drop FIND v(d2) AT=1
+.end

@@ -1,0 +1,15 @@
+References,Qty,Value,Footprint,Procurement specification
+D1-D23,23,Red,LED,Kingbright WP710A10ID 3mm diffused red
+D24,1,S1M,SMA,Vishay S1M-E3/61T 1A 1000V DO-214AC
+J1,1,BUS,IDC,Samtec TSW-105-07-G-D unshrouded 2x5 REAR
+U1 U2,2,7555,SO8,Analog Devices ICM7555ISA+ narrow SO-8
+Q1 Q2,2,7002,FET,onsemi 2N7002LT1G SOT-23 GSD
+R1-R22 R31 R32,24,4k7,R,0805 thick film 1% 125mW 100V
+R23 R26,2,2M55,R,0805 thick film 1% 125mW 100V
+R24 R25,2,49k9,R,0805 thick film 1% 125mW 100V
+R27 R28,2,10k,R,0805 thick film 1% 125mW 100V
+R29 R30,2,1M,R,0805 thick film 1% 125mW 100V
+C1 C4,2,1u,Film,WIMA MKS2C041001F00 63V select 5% P5 7.2x5x10
+C2 C3,2,10n,C,0805 X7R 50V 10%
+C5 C6,2,100n,C,0805 X7R 50V 10%
+C7,1,4u7,Bulk,1210 X7R 50V 10% require >=2uF at 13.2V
