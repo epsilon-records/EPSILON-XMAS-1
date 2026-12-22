@@ -153,7 +153,7 @@
 	(net 32 "Net-(D22-A)")
 	(net 33 "Net-(D23-A)")
 	(net 34 "/-12V")
-	(footprint "Seattle_Synths:CP_Radial_D5.0mm_P2.50mm"
+	(footprint "EPSILON:CP_Radial_D5.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "00e1a63f-dd1f-4c14-a90a-7ee4d7481d6a")
 		(at 109.84 66)
@@ -183,7 +183,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "EPSILON:CP_Radial_D5.0mm_P2.50mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -222,7 +222,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/14615d89-1be3-49d7-aac5-2be2e84ff77b")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.554775 -1.475)
@@ -1520,7 +1520,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:CP_Radial_D5.0mm_P2.50mm"
+	(footprint "EPSILON:CP_Radial_D5.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "0caeb49a-3eb8-4b83-a3ef-567b092bdbe7")
 		(at 109.04 121)
@@ -1550,7 +1550,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "EPSILON:CP_Radial_D5.0mm_P2.50mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1589,7 +1589,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/4c831ed1-0f81-4e27-bf2d-f44bab45e280")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.554775 -1.475)
@@ -2876,7 +2876,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D5.0mm"
+	(footprint "EPSILON:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "12663ea9-5f61-4ca1-af4b-be31193bb0ce")
 		(at 105.2781 35.372)
@@ -2907,7 +2907,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2946,7 +2946,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/508409ad-5191-4eda-ba9a-1c2220b15885")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.29 -1.545)
@@ -3097,7 +3097,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D3.0mm"
+	(footprint "EPSILON:LED_D3.0mm"
 		(layer "F.Cu")
 		(uuid "12bb2acf-2aa5-44f7-af14-4aae17d10260")
 		(at 99.4 97.2)
@@ -3127,7 +3127,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3169,7 +3169,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/c387a67e-27d2-49c7-a133-49ce5df01e3d")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -3341,7 +3341,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D3.0mm"
+	(footprint "EPSILON:LED_D3.0mm"
 		(layer "F.Cu")
 		(uuid "16a37206-077f-451d-9046-3cd60e45e8c0")
 		(at 99 113)
@@ -3371,7 +3371,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3413,7 +3413,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/34353898-6d1c-450e-befb-4c012b2f5611")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -3585,7 +3585,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "1d22c640-d2ad-4f74-96d6-e3aa0fe384c6")
 		(at 101.06 132)
@@ -3615,7 +3615,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3654,7 +3654,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/75aae725-976d-433a-97c4-86be49ebe9ae")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -3859,7 +3859,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "235c970c-0f20-49f6-828b-6a453beef51f")
 		(at 101.1 138.4)
@@ -3889,7 +3889,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3928,7 +3928,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/9ffe59c6-7bf6-4cff-b38f-ed5ff14c62c5")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -4133,7 +4133,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D3.0mm"
+	(footprint "EPSILON:LED_D3.0mm"
 		(layer "F.Cu")
 		(uuid "2446594e-0707-480f-a327-bfa84b79f7ce")
 		(at 103.86 83.4)
@@ -4163,7 +4163,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4205,7 +4205,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/217705c4-56f1-4adc-bb00-def3d4796957")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -4447,7 +4447,7 @@
 		(property ki_fp_filters "DIP*W7.62mm*")
 		(path "/be579f4e-4c8e-4e0b-8424-2bbaa5233588")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 6.46 8.95)
@@ -4700,7 +4700,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D3.0mm"
+	(footprint "EPSILON:LED_D3.0mm"
 		(layer "F.Cu")
 		(uuid "2d3a1304-9343-4366-b2cd-414d542b9616")
 		(at 109.8 112.8)
@@ -4730,7 +4730,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4772,7 +4772,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/d85f3a94-1cf2-46d0-9cbe-ab7920372508")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -4944,7 +4944,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D5.0mm"
+	(footprint "EPSILON:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "32b54643-f030-41a9-b44d-efcfeb4db53d")
 		(at 115.925 67.376)
@@ -4974,7 +4974,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5013,7 +5013,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/03733583-18da-4073-bae2-ce8005ec06c7")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.29 -1.545)
@@ -5164,7 +5164,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D5.0mm"
+	(footprint "EPSILON:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "334fcec9-14bb-408e-a61b-1e733f380c2d")
 		(at 91.665 102.2)
@@ -5194,7 +5194,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5233,7 +5233,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/96a69d0b-d75d-49ea-af08-fcb6cae2fc3b")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.29 -1.545)
@@ -5384,7 +5384,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "34394e37-3a86-4287-9cf2-f631a85c46e8")
 		(at 101.06 87.2)
@@ -5414,7 +5414,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5453,7 +5453,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/fa905c03-266c-48d6-bea2-5e247baff347")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -5647,7 +5647,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "3c0d3825-4de7-4f7b-b97e-743570fc79be")
 		(at 105.46 97.8)
@@ -5677,7 +5677,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5716,7 +5716,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/199534ea-d194-41b0-8f5d-27d7e0d62141")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -5921,7 +5921,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:MountingHole_3.2mm_M3_Oval"
+	(footprint "EPSILON:MountingHole_3.2mm_M3_Oval"
 		(layer "F.Cu")
 		(uuid "3f4c22be-3321-4d7a-afbc-44e384104efd")
 		(at 121.125 32.6)
@@ -5951,7 +5951,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:MountingHole_3.2mm_M3_Oval"
+		(property "Footprint" "EPSILON:MountingHole_3.2mm_M3_Oval"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6018,7 +6018,7 @@
 			(uuid "8f06bac4-537a-421b-9c24-8246a926faac")
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4151ede4-c411-4cad-b669-e7695776d5c1")
 		(at 101.26 53.8)
@@ -6048,7 +6048,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6087,7 +6087,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7db12958-f15e-4a9e-91c0-8ea13ed1a32b")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -6281,7 +6281,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "43028e6e-552a-428d-87cf-7d6a9ede262e")
 		(at 101.06 135.2)
@@ -6311,7 +6311,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6350,7 +6350,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/744c7a30-5e73-40d0-8509-e293d8eca318")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -6555,7 +6555,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D3.0mm"
+	(footprint "EPSILON:LED_D3.0mm"
 		(layer "F.Cu")
 		(uuid "44a54f5d-f258-43fc-94b9-90f8e5e0e21c")
 		(at 104.86 43.4)
@@ -6586,7 +6586,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6628,7 +6628,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/99b32ea5-64f7-4c55-a67f-c4097b898d97")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -6800,7 +6800,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4829bc41-52d5-4d78-bcaf-7c70a1ace472")
 		(at 101.06 129)
@@ -6830,7 +6830,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6869,7 +6869,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b7ebad07-9d09-470e-a1fb-3e9f6bef6416")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -7074,7 +7074,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "48526ac8-ef6a-4bb5-b168-0f6ad1080f70")
 		(at 100.86 71.44)
@@ -7104,7 +7104,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7143,7 +7143,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/a01a18fa-3e9d-453b-ba2d-37891ba5c1fc")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -7337,7 +7337,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4999a761-3e84-447d-aa2d-b084a5902e83")
 		(at 101.14 108.324)
@@ -7367,7 +7367,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7406,7 +7406,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/af9b0897-b24f-474f-a8d0-7ff025a8bd3e")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -7681,7 +7681,7 @@
 		(property ki_fp_filters "DIP*W7.62mm*")
 		(path "/85d922aa-ceb1-4a4e-93b6-01b9122ae4a4")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 6.46 8.95)
@@ -7934,7 +7934,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:MountingHole_3.2mm_M3_Oval"
+	(footprint "EPSILON:MountingHole_3.2mm_M3_Oval"
 		(layer "F.Cu")
 		(uuid "4e58701b-265b-431a-bfaa-027992da5cfc")
 		(at 92 155.6)
@@ -7964,7 +7964,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:MountingHole_3.2mm_M3_Oval"
+		(property "Footprint" "EPSILON:MountingHole_3.2mm_M3_Oval"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8031,7 +8031,7 @@
 			(uuid "5ae81b87-be01-46fc-9786-157861ecfb0e")
 		)
 	)
-	(footprint "Seattle_Synths:LED_D3.0mm"
+	(footprint "EPSILON:LED_D3.0mm"
 		(layer "F.Cu")
 		(uuid "5151117d-d1d6-4209-872f-5e4c7cf1f2a8")
 		(at 113.6 101.6)
@@ -8061,7 +8061,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8103,7 +8103,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/aadb2075-44ea-4bcf-95ee-4659c82cf606")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -8275,7 +8275,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D5.0mm"
+	(footprint "EPSILON:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "517db339-6afb-451c-a639-4b940859f8cb")
 		(at 93.865 84.2)
@@ -8305,7 +8305,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8344,7 +8344,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/64bac514-1c30-418d-941f-a3be1cec33cd")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.29 -1.545)
@@ -8506,7 +8506,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "51aa133b-90e9-4ce1-89de-71f288ada53d")
 		(at 113.74 147.8)
@@ -8536,7 +8536,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8575,7 +8575,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/974159f8-e33a-488b-b2a1-5c2a435dfd13")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -8769,7 +8769,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "5becce1e-be5b-47ea-881b-697185275c9b")
 		(at 88.66 147.8)
@@ -8799,7 +8799,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8838,7 +8838,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c1128ab2-33b5-4fd3-ab7c-53e204607d83")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -9032,7 +9032,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "66b94a9d-7c78-4f95-bca3-18eeaa3932bc")
 		(at 100.98 125.8)
@@ -9062,7 +9062,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9101,7 +9101,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/4995d0f1-51df-4cd0-a995-aac1ab361ede")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -9295,7 +9295,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:CP_Radial_D5.0mm_P2.50mm"
+	(footprint "EPSILON:CP_Radial_D5.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "6d0df376-a1f8-4f80-af3a-740b58b8c754")
 		(at 113.3349 93.4)
@@ -9325,7 +9325,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "EPSILON:CP_Radial_D5.0mm_P2.50mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9364,7 +9364,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/1ad00f60-be05-434e-a24e-8b7f6f4b4f4a")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.554775 -1.475)
@@ -10651,7 +10651,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:CP_Radial_D5.0mm_P2.50mm"
+	(footprint "EPSILON:CP_Radial_D5.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "6f3478d5-8817-4625-954a-a15550cb8a5a")
 		(at 105.9349 49)
@@ -10682,7 +10682,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "EPSILON:CP_Radial_D5.0mm_P2.50mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10721,7 +10721,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/a2bb58f8-23f8-48b7-a8fc-005a1ae7b8d2")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.554775 -1.475)
@@ -12008,7 +12008,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "71038263-b2d2-42e5-a1de-ed6a1fab6ff9")
 		(at 119.62 116.6 180)
@@ -12038,7 +12038,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12077,7 +12077,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/a1b9d34d-8ab0-4e66-8dc0-99bfa9f910aa")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 9.12 0)
@@ -12282,7 +12282,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D3.0mm"
+	(footprint "EPSILON:LED_D3.0mm"
 		(layer "F.Cu")
 		(uuid "7be19c6d-4a31-40e6-ac63-dd4f3b2dc0f2")
 		(at 111.86 81.2)
@@ -12312,7 +12312,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12354,7 +12354,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/a8c909da-15b8-48f7-b3df-407d5fc85999")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -12526,7 +12526,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "7be73751-52be-4780-be85-8d5a8e73b4c3")
 		(at 100.1704 84.2138 75)
@@ -12556,7 +12556,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 75)
 			(layer "F.Fab")
 			(hide yes)
@@ -12595,7 +12595,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/027eb9c1-677e-446b-8db9-58854d9c80c6")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.81 -1.37)
@@ -12789,7 +12789,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:MountingHole_3.2mm_M3_Oval"
+	(footprint "EPSILON:MountingHole_3.2mm_M3_Oval"
 		(layer "F.Cu")
 		(uuid "7c9c798f-b773-4b86-802a-40966f4c765a")
 		(at 121.4 155.6)
@@ -12819,7 +12819,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:MountingHole_3.2mm_M3_Oval"
+		(property "Footprint" "EPSILON:MountingHole_3.2mm_M3_Oval"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12886,7 +12886,7 @@
 			(uuid "f5d50154-649c-4adc-b949-4536f44ccc21")
 		)
 	)
-	(footprint "Seattle_Synths:LED_D5.0mm"
+	(footprint "EPSILON:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "83bc661e-dae6-4b09-a8fa-3a42eaa4ac4e")
 		(at 99.86 49)
@@ -12917,7 +12917,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12956,7 +12956,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/551f5613-c701-434e-bdf5-5dfe4a63f257")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.29 -1.545)
@@ -13107,7 +13107,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "85874164-6963-4a1a-8b71-5805e3d7babb")
 		(at 101.06 105.2)
@@ -13137,7 +13137,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13176,7 +13176,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f7002a4b-2b70-4b8f-a0aa-3d79ee42d218")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -13370,7 +13370,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D3.0mm"
+	(footprint "EPSILON:LED_D3.0mm"
 		(layer "F.Cu")
 		(uuid "882c4afe-3439-42cf-b744-8b3220d058b9")
 		(at 101.4 66.2)
@@ -13400,7 +13400,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13442,7 +13442,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/2a137363-9590-4ff5-94bb-d3517a897b73")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -13614,7 +13614,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "8b942b69-2dc2-47c0-b0f8-11d5388cf966")
 		(at 101.06 90.248)
@@ -13644,7 +13644,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13683,7 +13683,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/86762581-95dd-4dba-bf76-514d87c29f9d")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -13888,7 +13888,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D5.0mm"
+	(footprint "EPSILON:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "8e47b131-5b4d-4696-a43c-46b3a905aec2")
 		(at 122.325 123.8)
@@ -13918,7 +13918,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13957,7 +13957,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/d689a89a-fb75-4ccf-9978-902c6ac20d00")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.29 -1.545)
@@ -14108,7 +14108,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "945c453a-6fc5-49d3-a79e-d0fd7b905332")
 		(at 98.64 101.6)
@@ -14138,7 +14138,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14177,7 +14177,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/52e5983b-9dfb-409a-81ef-7a1164247aff")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -14371,7 +14371,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "99fad3bc-3321-4ad7-9aaf-82127040d2ef")
 		(at 109.2 84.36 90)
@@ -14401,7 +14401,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14440,7 +14440,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/3da80520-46ab-4cf8-bf1b-5986b2f7bc12")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 8.35 -1.37)
@@ -14645,7 +14645,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D5.0mm"
+	(footprint "EPSILON:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "9b9f9b9b-9105-431c-bc46-7cc0f7598ace")
 		(at 95.26 67.4)
@@ -14675,7 +14675,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14714,7 +14714,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/bb3b4746-949a-4e66-82f2-d38f22b834e4")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.29 -1.545)
@@ -14876,7 +14876,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "9c677de6-bdf6-4841-9bb7-506d0eb866df")
 		(at 96 123.28 90)
@@ -14906,7 +14906,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14945,7 +14945,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e71cb524-34ab-4104-ab47-6c731e31b8c3")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 8.35 -1.37)
@@ -15150,7 +15150,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D3.0mm"
+	(footprint "EPSILON:LED_D3.0mm"
 		(layer "F.Cu")
 		(uuid "9eb7f1d3-9b38-447d-8071-cb5daf64112f")
 		(at 114.6 120.8)
@@ -15180,7 +15180,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15222,7 +15222,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/c6d6aca5-94ea-4bcb-9b67-4dc7ac01d98d")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -15394,7 +15394,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D5.0mm"
+	(footprint "EPSILON:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "aa94035f-94ec-4dbd-b6e2-f73e3753c2b2")
 		(at 120.2 102.2)
@@ -15424,7 +15424,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15463,7 +15463,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/79e15222-2de6-476d-b827-831d3f4374d0")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.29 -1.545)
@@ -15614,7 +15614,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:XMAS"
+	(footprint "EPSILON:XMAS"
 		(layer "F.Cu")
 		(uuid "ab3bb351-9f7a-47e3-b2b9-c9b5741d4346")
 		(at 107.8 90.8)
@@ -15642,7 +15642,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:XMAS"
+		(property "Footprint" "EPSILON:XMAS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15896,7 +15896,7 @@
 			(uuid "77f466ad-3f92-411f-bdb4-213517b86512")
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "ab56e67f-702f-48b4-a873-a285b1dc54b7")
 		(at 101.18 141.6)
@@ -15926,7 +15926,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15965,7 +15965,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c612e052-a036-4d36-9b7c-8945133b3243")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -16170,7 +16170,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "b17d88aa-6ab7-4605-8e4e-2f5a1ef60950")
 		(at 101.18 147.8)
@@ -16200,7 +16200,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16239,7 +16239,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/40b53478-901f-4d2f-adbd-02f09a7a0c93")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -16444,7 +16444,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D5.0mm"
+	(footprint "EPSILON:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "bfc484ed-f63f-452e-92fd-8fc1c407da9e")
 		(at 117.6 84)
@@ -16474,7 +16474,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16513,7 +16513,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/2098c620-fe74-4f82-8454-cbbe2813fbd1")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.29 -1.545)
@@ -16664,7 +16664,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c9f37f5d-80c9-4f6c-a65d-667b7a081f1c")
 		(at 105.74 121.88 90)
@@ -16694,7 +16694,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16733,7 +16733,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2bd01f9e-dc53-4141-b23a-8db4d1c95125")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 8.35 -1.37)
@@ -16938,7 +16938,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "cad29a09-5ffa-4710-a6b3-e1587fe35664")
 		(at 106.74 67.08 90)
@@ -16968,7 +16968,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -17007,7 +17007,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/15f97186-1a2f-4e76-9053-2c1d6eacb341")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 8.35 -1.37)
@@ -17201,7 +17201,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D5.0mm"
+	(footprint "EPSILON:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "ce8473b9-3092-4e40-9dbc-f0901ed98115")
 		(at 89.46 124.6)
@@ -17230,7 +17230,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17269,7 +17269,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/cd7c5eb5-4139-4bd7-9fbb-d689166341cb")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.29 -1.545)
@@ -17420,7 +17420,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "d4d85416-e19c-4725-9971-5dc5421b78d6")
 		(at 101.18 144.6)
@@ -17450,7 +17450,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17489,7 +17489,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b52a592b-bc60-4f38-b962-0d166ea05c68")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.04 0)
@@ -17694,7 +17694,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:MountingHole_3.2mm_M3_Oval"
+	(footprint "EPSILON:MountingHole_3.2mm_M3_Oval"
 		(layer "F.Cu")
 		(uuid "d9cf301d-0cb6-4899-b201-199f537df889")
 		(at 92.2 32.6)
@@ -17724,7 +17724,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:MountingHole_3.2mm_M3_Oval"
+		(property "Footprint" "EPSILON:MountingHole_3.2mm_M3_Oval"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17791,7 +17791,7 @@
 			(uuid "0d330d39-336b-4cf8-a560-c065ab0c7c2f")
 		)
 	)
-	(footprint "Seattle_Synths:LED_D3.0mm"
+	(footprint "EPSILON:LED_D3.0mm"
 		(layer "F.Cu")
 		(uuid "e9b067f1-dfb0-4f31-b471-1a1c1a5da6bb")
 		(at 109.4 59.6)
@@ -17821,7 +17821,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17863,7 +17863,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/c8fb3ca6-e204-40b0-b195-b10e83684776")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -18035,7 +18035,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D3.0mm"
+	(footprint "EPSILON:LED_D3.0mm"
 		(layer "F.Cu")
 		(uuid "eb372991-244f-4b64-9e62-0dca1530479a")
 		(at 106.6 94)
@@ -18065,7 +18065,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18107,7 +18107,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/ff65a788-5880-4beb-9853-df0a3a22fef4")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -18279,7 +18279,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D3.0mm"
+	(footprint "EPSILON:LED_D3.0mm"
 		(layer "F.Cu")
 		(uuid "ee84c31d-3877-4908-ae6a-eeb0a83fdde5")
 		(at 99.66 120.2)
@@ -18309,7 +18309,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D3.0mm"
+		(property "Footprint" "EPSILON:LED_D3.0mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18351,7 +18351,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/a7ed4aae-ce38-4a7b-90af-dd9781ec4323")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -18523,7 +18523,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:LED_D5.0mm"
+	(footprint "EPSILON:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "fedaf47b-d819-4098-bac1-9feff11dd2b3")
 		(at 111.925 49)
@@ -18554,7 +18554,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:LED_D5.0mm"
+		(property "Footprint" "EPSILON:LED_D5.0mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18593,7 +18593,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/44e27475-eead-469a-972d-8c4e52429074")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.29 -1.545)
@@ -18744,7 +18744,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "B.Cu")
 		(uuid "b5fec066-a944-4807-b367-362fedceec78")
 		(at 100.14 151.2 180)
@@ -18774,7 +18774,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -18816,7 +18816,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6a5b5fb3-5c61-451b-af25-a6af5d61bc04")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 8.35 1.37)
@@ -19010,7 +19010,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "B.Cu")
 		(uuid "e56b31da-99f7-47c0-bc0f-7449934683fa")
 		(at 125.02 151.2 180)
@@ -19041,7 +19041,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -19083,7 +19083,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b053b42a-eda1-40bf-981f-fc54f497a89e")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 8.35 1.37)
@@ -19277,7 +19277,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(footprint "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "B.Cu")
 		(uuid "e9474ae3-257d-4672-8215-9c5c8b6abbe0")
 		(at 112.54 151.2 180)
@@ -19307,7 +19307,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -19349,7 +19349,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2289186a-e441-4b11-8c00-f0169c6b66d1")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 8.35 1.37)
@@ -19543,7 +19543,7 @@
 			)
 		)
 	)
-	(footprint "Seattle_Synths:PinHeader_2x05_P2.54mm_Vertical"
+	(footprint "EPSILON:PinHeader_2x05_P2.54mm_Vertical"
 		(layer "B.Cu")
 		(uuid "effa2332-55f8-4c3c-9d90-939161a1c30b")
 		(at 121.94 47.2 180)
@@ -19573,7 +19573,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" "Seattle_Synths:PinHeader_2x05_P2.54mm_Vertical"
+		(property "Footprint" "EPSILON:PinHeader_2x05_P2.54mm_Vertical"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -19614,7 +19614,7 @@
 		)
 		(path "/d6bd8bf1-faa1-4998-aaf1-371aef1377bd")
 		(sheetname "Root")
-		(sheetfile "SS-XMAS.kicad_sch")
+		(sheetfile "EPSILON-XMAS-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 3.87 1.33)
@@ -19986,13 +19986,13 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "Seattle Synths\nSS-XMAS-1"
+	(gr_text "EPSILON\nEPSILON-XMAS-1"
 		(at 92.6 56.4 90)
 		(layer "F.SilkS")
 		(uuid "4c8f1f0d-027a-4920-9ca7-be6bf216edc0")
 		(effects
 			(font
-				(size 1.5 1.5)
+				(size 1.5 1.2)
 				(thickness 0.3)
 				(bold yes)
 			)

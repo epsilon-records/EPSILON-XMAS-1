@@ -2,20 +2,20 @@
   (base_design freerouting)
   (placement
     (resolution um 10)
-    (component Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    (component EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
       (place R21 1067400 -670800 front 90)
       (place R16 1057400 -1218800 front 90)
       (place R15 1092000 -843600 front 90)
       (place R11 1011000 -1384000 front 0)
       (place R10 1010600 -1352000 front 0)
     )
-    (component Seattle_Synths:MountingHole_3.2mm_M3_Oval
+    (component EPSILON:MountingHole_3.2mm_M3_Oval
       (place BOTTOM_RIGHT_MOUNT 1214000 -1556000 front 0)
       (place TOP_RIGHT_MOUNT 1211250 -326000 front 0)
       (place TOP_LEFT_MOUNT 922000 -326000 front 0)
       (place BOTTOM_LEFT_MOUNT 920000 -1556000 front 0)
     )
-    (component Seattle_Synths:LED_D3.0mm
+    (component EPSILON:LED_D3.0mm
       (place D12 1146000 -1208000 front 0)
       (place D23 1098000 -1128000 front 0)
       (place D22 996600 -1202000 front 0)
@@ -34,7 +34,7 @@
     (component "Package_DIP:DIP-8_W7.62mm::1"
       (place U1 987400 -1446200 front 180)
     )
-    (component Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::1
+    (component EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::1
       (place R27 1137400 -1478000 front 0)
       (place R26 886600 -1478000 front 0)
       (place R25 1250200 -1512000 back 0)
@@ -57,16 +57,16 @@
       (place R2 1008600 -714400 front 0)
       (place R1 1012600 -538000 front 0)
     )
-    (component Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::2
+    (component EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::2
       (place R22 1001704 -842138 front 75)
     )
-    (component Seattle_Synths:PinHeader_2x05_P2.54mm_Vertical
+    (component EPSILON:PinHeader_2x05_P2.54mm_Vertical
       (place J1 1219400 -472000 back 0)
     )
-    (component Seattle_Synths:LED_D3.0mm::1
+    (component EPSILON:LED_D3.0mm::1
       (place D15 1094000 -596000 front 0)
     )
-    (component Seattle_Synths:LED_D5.0mm
+    (component EPSILON:LED_D5.0mm
       (place D11 1176000 -840000 front 0)
       (place D10 916650 -1022000 front 0)
       (place D9 1223250 -1238000 front 0)
@@ -77,15 +77,15 @@
       (place D1 1052781 -353720 front 0)
       (place D2 998600 -490000 front 0)
     )
-    (component Seattle_Synths:LED_D5.0mm::1
+    (component EPSILON:LED_D5.0mm::1
       (place D8 894600 -1246000 front 0)
       (place D6 1202000 -1022000 front 0)
     )
-    (component Seattle_Synths:CP_Radial_D5.0mm_P2.50mm
+    (component EPSILON:CP_Radial_D5.0mm_P2.50mm
       (place C4 1090400 -1210000 front 0)
       (place C2 1059349 -490000 front 0)
     )
-    (component Seattle_Synths:CP_Radial_D5.0mm_P2.50mm::1
+    (component EPSILON:CP_Radial_D5.0mm_P2.50mm::1
       (place C3 1098400 -660000 front 0)
       (place C1 1133349 -934000 front 0)
     )

@@ -12,7 +12,7 @@ for x in (7.5,32.9):
  for y in (3,125.5):rect(x-3.2,y-1.7,6.4,3.4,1.7)
 for x in (5,35):
  for y in (14,114):rect(x-1.35,y-1.35,2.7,2.7,1.35)
-txt(0,-8,'EPSILON XMAS   /   B     FRONT     mm     +X right    +Y down    origin panel top left')
+txt(0,-8,'EPSILON-XMAS-1   /   B     FRONT     mm     +X right    +Y down    origin panel top left')
 txt(0,-3,'|----- 40.30 -----|')
 txt(-13,64,'128.50')
 rows=[]

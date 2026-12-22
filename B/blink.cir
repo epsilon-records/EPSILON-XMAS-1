@@ -1,4 +1,4 @@
-EPSILON XMAS B nominal behavioral timer and equivalent parallel LED branches
+EPSILON-XMAS-1 B nominal behavioral timer and equivalent parallel LED branches
 Vbus raw 0 12
 D24 raw v rect
 .model rect D(Is=10n Rs=.25 N=1.6)

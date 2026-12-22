@@ -1,4 +1,4 @@
-# EPSILON XMAS B · prototype review
+# EPSILON-XMAS-1 B · prototype review
 
 ## Baseline
 

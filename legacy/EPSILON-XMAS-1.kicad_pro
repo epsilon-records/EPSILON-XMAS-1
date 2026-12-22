@@ -444,7 +444,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "SS-XMAS.kicad_pro",
+    "filename": "EPSILON-XMAS-1.kicad_pro",
     "version": 1
   },
   "net_settings": {
@@ -490,7 +490,7 @@
   },
   "schematic": {
     "annotate_start_num": 0,
-    "bom_export_filename": "SS-XMAS.csv",
+    "bom_export_filename": "EPSILON-XMAS-1.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",

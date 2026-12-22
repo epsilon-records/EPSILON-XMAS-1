@@ -1,4 +1,4 @@
-(pcb "/Users/natehouk/Documents/SS-XMAS/temp-freerouting.dsn"
+(pcb "/Users/natehouk/Documents/EPSILON-XMAS-1/temp-freerouting.dsn"
   (parser
     (string_quote ")
     (space_in_quoted_tokens on)
@@ -33,23 +33,23 @@
     )
   )
   (placement
-    (component Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    (component EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
       (place R21 106740.000000 -67080.000000 front 90.000000 (PN 220K))
       (place R16 105740.000000 -121880.000000 front 90.000000 (PN 220K))
       (place R15 109200.000000 -84360.000000 front 90.000000 (PN 220K))
       (place R11 101100.000000 -138400.000000 front 0.000000 (PN 220K))
       (place R10 101060.000000 -135200.000000 front 0.000000 (PN 220K))
     )
-    (component Seattle_Synths:XMAS
+    (component EPSILON:XMAS
       (place G*** 107800.000000 -90800.000000 front 0.000000 (PN LOGO))
     )
-    (component Seattle_Synths:MountingHole_3.2mm_M3_Oval
+    (component EPSILON:MountingHole_3.2mm_M3_Oval
       (place BOTTOM_RIGHT_MOUNT 121400.000000 -155600.000000 front 0.000000 (PN MountingHole_3.2mm_M3_Oval))
       (place TOP_RIGHT_MOUNT 121125.000000 -32600.000000 front 0.000000 (PN MountingHole_3.2mm_M3_Oval))
       (place TOP_LEFT_MOUNT 92200.000000 -32600.000000 front 0.000000 (PN MountingHole_3.2mm_M3_Oval))
       (place BOTTOM_LEFT_MOUNT 92000.000000 -155600.000000 front 0.000000 (PN MountingHole_3.2mm_M3_Oval))
     )
-    (component Seattle_Synths:LED_D3.0mm
+    (component EPSILON:LED_D3.0mm
       (place D12 114600.000000 -120800.000000 front 0.000000 (PN LED))
       (place D23 109800.000000 -112800.000000 front 0.000000 (PN LED))
       (place D22 99660.000000 -120200.000000 front 0.000000 (PN LED))
@@ -68,7 +68,7 @@
     (component "Package_DIP:DIP-8_W7.62mm::1"
       (place U1 98740.000000 -144620.000000 front 180.000000 (PN ICM7555xP))
     )
-    (component Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::1
+    (component EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::1
       (place R27 113740.000000 -147800.000000 front 0.000000 (PN 220K))
       (place R26 88660.000000 -147800.000000 front 0.000000 (PN 511K))
       (place R25 125020.000000 -151200.000000 back 0.000000 (PN 10K))
@@ -91,16 +91,16 @@
       (place R2 100860.000000 -71440.000000 front 0.000000 (PN 220K))
       (place R1 101260.000000 -53800.000000 front 0.000000 (PN 220K))
     )
-    (component Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::2
+    (component EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::2
       (place R22 100170.400000 -84213.800000 front 75.000000 (PN 220K))
     )
-    (component Seattle_Synths:PinHeader_2x05_P2.54mm_Vertical
+    (component EPSILON:PinHeader_2x05_P2.54mm_Vertical
       (place J1 121940.000000 -47200.000000 back 0.000000 (PN EURO_PWR_2x5))
     )
-    (component Seattle_Synths:LED_D3.0mm::1
+    (component EPSILON:LED_D3.0mm::1
       (place D15 109400.000000 -59600.000000 front 0.000000 (PN LED))
     )
-    (component Seattle_Synths:LED_D5.0mm
+    (component EPSILON:LED_D5.0mm
       (place D11 117600.000000 -84000.000000 front 0.000000 (PN LED))
       (place D10 91665.000000 -102200.000000 front 0.000000 (PN LED))
       (place D9 122325.000000 -123800.000000 front 0.000000 (PN LED))
@@ -111,21 +111,21 @@
       (place D1 105278.100000 -35372.000000 front 0.000000 (PN LED))
       (place D2 99860.000000 -49000.000000 front 0.000000 (PN LED))
     )
-    (component Seattle_Synths:LED_D5.0mm::1
+    (component EPSILON:LED_D5.0mm::1
       (place D8 89460.000000 -124600.000000 front 0.000000 (PN LED))
       (place D6 120200.000000 -102200.000000 front 0.000000 (PN LED))
     )
-    (component Seattle_Synths:CP_Radial_D5.0mm_P2.50mm
+    (component EPSILON:CP_Radial_D5.0mm_P2.50mm
       (place C4 109040.000000 -121000.000000 front 0.000000 (PN 5uF))
       (place C2 105934.900000 -49000.000000 front 0.000000 (PN 10nF))
     )
-    (component Seattle_Synths:CP_Radial_D5.0mm_P2.50mm::1
+    (component EPSILON:CP_Radial_D5.0mm_P2.50mm::1
       (place C3 109840.000000 -66000.000000 front 0.000000 (PN 10nF))
       (place C1 113334.900000 -93400.000000 front 0.000000 (PN 5uF))
     )
   )
   (library
-    (image Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    (image EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
       (outline (path signal 50  11210 1500  -1050 1500))
       (outline (path signal 50  11210 -1500  11210 1500))
       (outline (path signal 50  -1050 -1500  11210 -1500))
@@ -145,9 +145,9 @@
       (pin Oval[A]Pad_1600x1600_um 2 10160 0)
       (pin Round[A]Pad_1600_um 1 0 0)
     )
-    (image Seattle_Synths:XMAS
+    (image EPSILON:XMAS
     )
-    (image Seattle_Synths:MountingHole_3.2mm_M3_Oval
+    (image EPSILON:MountingHole_3.2mm_M3_Oval
       (outline (path signal 150  4000 0  3980.74 -392.069  3923.14 -780.361  3827.76 -1161.14
             3695.52 -1530.73  3527.68 -1885.59  3325.88 -2222.28  3092.04 -2537.57
             2828.43 -2828.43  2537.57 -3092.04  2222.28 -3325.88  1885.59 -3527.68
@@ -166,7 +166,7 @@
             3827.76 1161.14  3923.14 780.361  3980.74 392.069  4000 0))
       (pin Oval[TB]Pad_7400x3200_um @1 0 0)
     )
-    (image Seattle_Synths:LED_D3.0mm
+    (image EPSILON:LED_D3.0mm
       (outline (path signal 100  2770 0  2750.57 -240.617  2692.8 -475.002  2598.18 -697.085
             2469.16 -901.113  2309.09 -1081.8  2122.1 -1234.48  1913.04 -1355.18
             1687.33 -1440.78  1450.81 -1489.06  1209.6 -1498.78  969.961 -1469.69
@@ -320,7 +320,7 @@
       (pin Oval[A]Pad_1600x1600_um 2 0 -2540)
       (pin Rect[A]Pad_1600x1600_um 1 0 0)
     )
-    (image Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::1
+    (image EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::1
       (outline (path signal 100  1930 1250  1930 -1250))
       (outline (path signal 100  1930 -1250  8230 -1250))
       (outline (path signal 100  8230 -1250  8230 1250))
@@ -340,7 +340,7 @@
       (pin Round[A]Pad_1600_um 1 0 0)
       (pin Oval[A]Pad_1600x1600_um 2 10160 0)
     )
-    (image Seattle_Synths:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::2
+    (image EPSILON:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::2
       (outline (path signal 50  11210 1500  -1050 1500))
       (outline (path signal 50  11210 -1500  11210 1500))
       (outline (path signal 50  -1050 -1500  11210 -1500))
@@ -360,7 +360,7 @@
       (pin Oval[A]Pad_1600x1600_um 2 10160 -0.001)
       (pin Round[A]Pad_1600_um 1 0 0)
     )
-    (image Seattle_Synths:PinHeader_2x05_P2.54mm_Vertical
+    (image EPSILON:PinHeader_2x05_P2.54mm_Vertical
       (outline (path signal 50  4350 1800  -1800 1800))
       (outline (path signal 50  4350 -11950  4350 1800))
       (outline (path signal 50  -1800 -11950  4350 -11950))
@@ -389,7 +389,7 @@
       (pin Oval[A]Pad_1700x1700_um 2 2540 0)
       (pin Rect[A]Pad_1700x1700_um 1 0 0)
     )
-    (image Seattle_Synths:LED_D3.0mm::1
+    (image EPSILON:LED_D3.0mm::1
       (outline (path signal 120  -290 1236  -290 1080))
       (outline (path signal 120  -290 -1080  -290 -1236))
       (outline (path signal 0  1498.72 2037.2  1754.1 1992.02  2001.73 1914.96  2237.65 1807.25
@@ -475,7 +475,7 @@
       (pin Rect[A]Pad_1800x1800_um 1 0 0)
       (pin Round[A]Pad_1800_um 2 2540 0)
     )
-    (image Seattle_Synths:LED_D5.0mm
+    (image EPSILON:LED_D5.0mm
       (outline (path signal 50  4500 3250  -1950 3250))
       (outline (path signal 50  4500 -3250  4500 3250))
       (outline (path signal 50  -1950 -3250  4500 -3250))
@@ -568,7 +568,7 @@
       (pin Round[A]Pad_1800_um 2 2540 0)
       (pin Rect[A]Pad_1800x1800_um 1 0 0)
     )
-    (image Seattle_Synths:LED_D5.0mm::1
+    (image EPSILON:LED_D5.0mm::1
       (outline (path signal 0  1551.31 2936.56  1882.04 2885.81  2204.9 2797.94  2515.72 2674.07
             2810.53 2515.81  3085.51 2325.17  3337.14 2104.63  3562.17 1857
             3757.71 1585.49  3921.25 1293.58  4050.69 985.031  4144.35 663.808
@@ -661,7 +661,7 @@
       (pin Rect[A]Pad_1800x1800_um 1 0 0)
       (pin Round[A]Pad_1800_um 2 2540 0)
     )
-    (image Seattle_Synths:CP_Radial_D5.0mm_P2.50mm
+    (image EPSILON:CP_Radial_D5.0mm_P2.50mm
       (outline (path signal 100  3750 0  3731.05 -307.221  3674.49 -609.784  3581.18 -903.104
             3452.53 -1182.73  3290.49 -1444.43  3097.52 -1684.24  2876.55 -1898.51
             2630.91 -2084.01  2364.35 -2237.91  2080.89 -2357.89  1784.83 -2442.12
@@ -828,7 +828,7 @@
       (pin Rect[A]Pad_1600x1600_um 1 0 0)
       (pin Round[A]Pad_1600_um 2 2500 0)
     )
-    (image Seattle_Synths:CP_Radial_D5.0mm_P2.50mm::1
+    (image EPSILON:CP_Radial_D5.0mm_P2.50mm::1
       (outline (path signal 120  -1304.78 1725  -1304.78 1225))
       (outline (path signal 120  -1554.78 1475  -1054.78 1475))
       (outline (path signal 120  3851 284  3851 -284))

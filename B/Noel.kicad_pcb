@@ -8,7 +8,7 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "EPSILON XMAS / Noel")
+		(title "EPSILON-XMAS-1 / Noel")
 		(rev "B")
 	)
 	(layers
@@ -5662,7 +5662,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "EPSILON XMAS   /   B"
+	(gr_text "EPSILON-XMAS-1   /   B"
 		(at 100 85 0)
 		(layer "B.SilkS")
 		(uuid "2c083807-2da3-4029-8078-4e02c335554f")
