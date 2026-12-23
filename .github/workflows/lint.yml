@@ -1,0 +1,36 @@
+name: Format, lint and static analysis
+
+on:
+  pull_request:
+    paths:
+      - '**'
+      - '!legacy/**'
+  push:
+    branches: [main]
+    paths:
+      - '**'
+      - '!legacy/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lint-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: Format and lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: 0.13.16
+          cache-dependency-glob: scripts/uv.lock
+      - name: Run all formatters, linters and analyzers
+        run: scripts/check

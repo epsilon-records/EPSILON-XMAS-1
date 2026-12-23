@@ -1,5 +1,7 @@
+import itertools
+import os
+import uuid
 from math import *
-import uuid, csv, os
 
 uid = lambda: str(uuid.uuid4())
 parts = {}
@@ -38,24 +40,24 @@ def pair(d, w, h, dr=0):
     return [(i * d / 2, 0, w, h) + ((dr,) if dr else ()) for i in (-1, 1)]
 
 
-pads = dict(
-    R=R,
-    C=R,
-    LED=pair(2.54, 1.8, 1.8, 1),
-    Film=pair(5, 1.9, 1.9, 1),
-    SMA=pair(4.4, 2, 2),
-    Bulk=pair(3, 1.4, 2.1),
-    SO8=[(i * 2.7, i * j * 1.27 / 2, 1.6, 0.65) for i in (-1, 1) for j in (3, 1, -1, -3)],
-    FET=[(-1, -0.95, 1.25, 0.65), (-1, 0.95, 1.25, 0.65), (1, 0, 1.25, 0.65)],
-    IDC=[(i * 1.27, j * 2.54, 1.8, 1.8, 1.05) for j in (2, 1, 0, -1, -2) for i in (-1, 1)],
-)
-names = dict(
-    LED="K A",
-    SMA="K A",
-    SO8="GND TR OUT RESET CV THR DIS VCC",
-    FET="G S D",
-    IDC="-12 -12 GND GND GND GND GND GND +12 +12",
-)
+pads = {
+    "R": R,
+    "C": R,
+    "LED": pair(2.54, 1.8, 1.8, 1),
+    "Film": pair(5, 1.9, 1.9, 1),
+    "SMA": pair(4.4, 2, 2),
+    "Bulk": pair(3, 1.4, 2.1),
+    "SO8": [(i * 2.7, i * j * 1.27 / 2, 1.6, 0.65) for i in (-1, 1) for j in (3, 1, -1, -3)],
+    "FET": [(-1, -0.95, 1.25, 0.65), (-1, 0.95, 1.25, 0.65), (1, 0, 1.25, 0.65)],
+    "IDC": [(i * 1.27, j * 2.54, 1.8, 1.8, 1.05) for j in (2, 1, 0, -1, -2) for i in (-1, 1)],
+}
+names = {
+    "LED": "K A",
+    "SMA": "K A",
+    "SO8": "GND TR OUT RESET CV THR DIS VCC",
+    "FET": "G S D",
+    "IDC": "-12 -12 GND GND GND GND GND GND +12 +12",
+}
 
 
 def add(ref, val, k, x, y, nets, sx, sy, dx=0, dy=-2):
@@ -99,7 +101,8 @@ for i, x in enumerate((10, 30)):
 
 
 def write(p, s):
-    open(p, "w").write(s)
+    with open(p, "w") as stream:
+        stream.write(s)
 
 
 def fx(h=1):
@@ -301,7 +304,7 @@ def hole(x, y, w, h):
 
 new()
 nets = {}
-for a in sorted(set(sum([r[4] for r in parts.values()], []))):
+for a in sorted({net for r in parts.values() for net in r[4]}):
     nets[a] = p.NETINFO_ITEM(board, "/" + a)
     board.Add(nets[a])
 for x, y in mount:
@@ -335,8 +338,8 @@ line((14, 22.7), (26, 22.7), 0.6, p.B_SilkS)
 text(16, 21, "1", 1, True)
 text(26, 11, "+12", 1, True)
 text(20, 55, "EPSILON-XMAS-1   /   B", 1, True)
-from heapq import heappush, heappop
 from collections import defaultdict
+from heapq import heappop, heappush
 
 # quarter-mm routing grid
 obs = defaultdict(set)
@@ -479,7 +482,7 @@ for x, y in led:
 
 
 def path(*P, w=0.25):
-    for a, b in zip(P, P[1:]):
+    for a, b in itertools.pairwise(P):
         line(a, b, w)
 
 
@@ -511,7 +514,7 @@ for i, (x, y) in enumerate(led):
     ring(x, y, 2.65, 0.38 if i < 11 else 0.18)
 for sign in [1, -1]:
 
-    def branch(*P, w=0.28):
+    def branch(*P, w=0.28, sign=sign):
         path(*[(20 + sign * x, y) for x, y in P], w=w)
 
     branch(
