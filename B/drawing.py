@@ -1,6 +1,8 @@
 """Generate 1:1 SVG drill drawing and assembly schedule from the saved board."""
 
-import pcbnew as p, csv
+import csv
+
+import pcbnew as p
 
 b = p.LoadBoard("Noel.kicad_pcb")
 s = [
@@ -79,4 +81,5 @@ for i, t in enumerate(
     txt(49, 65 + 5 * i, t)
 rect(49, 127, 20, 0.25)
 s.append("</g></svg>")
-open("Mechanical-B.svg", "w").write("\n".join(s))
+with open("Mechanical-B.svg", "w") as stream:
+    stream.write("\n".join(s))

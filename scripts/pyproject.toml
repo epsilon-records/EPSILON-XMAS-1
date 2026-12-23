@@ -1,0 +1,15 @@
+# Pinned linters that ship as Python wheels. uv.lock records their hashes.
+# This lives here, not in the root, so a board build never installs it.
+[project]
+name = "offsuit-checks"
+version = "0"
+requires-python = ">=3.12"
+dependencies = [
+  "actionlint-py==1.7.12.25",
+  "ruff==0.17.8",
+  "shellcheck-py==0.12.0.1",
+  "zizmor==1.33.1",
+]
+
+[tool.uv]
+package = false

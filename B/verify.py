@@ -1,7 +1,12 @@
 """Audit board outputs directly. All drawing dimensions in mm from panel NW."""
 
-import sys, csv, re, math, pcbnew as p
+import csv
+import math
+import re
+import sys
 from pathlib import Path
+
+import pcbnew as p
 
 out = Path(sys.argv[1])
 b = p.LoadBoard("Noel.kicad_pcb")
@@ -76,7 +81,9 @@ for n, w, h in [("Noel", 38.3, 111.5), ("Solstice", 40.3, 128.5)]:
     print(n, w, h, len(paths), "Gerbers")
 print("Matched", len(P), "plated holes and all NPTH including four slots")
 expected = {}
-for row in list(csv.reader(open("BOM-B.csv")))[1:]:
+with open("BOM-B.csv") as stream:
+    rows = list(csv.reader(stream))[1:]
+for row in rows:
     refs = []
     for s in row[0].split():
         if "-" in s:

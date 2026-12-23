@@ -1,0 +1,104 @@
+#!/usr/bin/env bash
+# Every formatter, linter and static analyser, for CI and for you.
+#
+#   scripts/check          check everything
+#   scripts/check --fix    apply the formatters first
+#
+# Pinned tools live in scripts/pyproject.toml and scripts/uv.lock.
+set -uo pipefail
+cd "$(dirname "$0")/.." || exit 1
+root=$PWD
+
+fix=
+for arg in "$@"; do
+  case $arg in
+    --fix) fix=1 ;;
+    *)
+      sed -n '2,6s/^# \{0,1\}//p' "$0" >&2
+      exit 2
+      ;;
+  esac
+done
+
+logs=$(mktemp -d)
+trap 'rm -rf "$logs"' EXIT
+
+# Run one check, keep its output, and say how it went.
+run() {
+  local name=$1 log start=$SECONDS
+  shift
+  log=$logs/${name//[ /]/-}
+  if "$@" >"$log" 2>&1; then
+    echo "ok      $name ($((SECONDS - start))s)"
+    rm "$log"
+  else
+    echo "FAILED  $name ($((SECONDS - start))s)"
+  fi
+}
+
+# Tracked and new files matching the patterns, as a NUL-delimited list.
+files() {
+  local file
+  git ls-files -z -co --exclude-standard --deduplicate -- "$@" | while IFS= read -r -d '' file; do
+    if [[ -f $file ]]; then printf '%s\0' "$file"; fi
+  done
+}
+
+# Run a command on those files: on_files '*.py' -- ruff check
+on_files() {
+  local patterns=() list=() file listing
+  while [[ $1 != -- ]]; do
+    patterns+=("$1")
+    shift
+  done
+  shift
+  listing=$(mktemp) || return 1
+  if ! files "${patterns[@]}" >"$listing"; then
+    rm -f "$listing"
+    return 1
+  fi
+  while IFS= read -r -d '' file; do list+=("$file"); done <"$listing"
+  rm -f "$listing"
+  [[ ${#list[@]} -gt 0 ]] || return 0
+  "$@" "${list[@]}"
+}
+
+# Tools from scripts/uv.lock, so local and CI run exactly the same versions.
+py() { uv run --quiet --project scripts --locked "$@"; }
+
+check_python() {
+  [[ -z $fix ]] || on_files '*.py' -- py ruff format --quiet
+  run "ruff format" on_files '*.py' -- py ruff format --check
+  [[ -z $fix ]] || on_files '*.py' -- py ruff check --fix --quiet
+  run "ruff check" on_files '*.py' -- py ruff check
+}
+
+check_shell() {
+  run "shellcheck" on_files '*.sh' 'scripts/check' -- py shellcheck
+}
+
+check_workflows() {
+  run "actionlint" py actionlint
+  run "zizmor" py zizmor --offline --persona=pedantic .github
+}
+
+command -v uv >/dev/null || {
+  echo "Install uv: https://docs.astral.sh/uv/" >&2
+  exit 1
+}
+py true || exit 1
+
+check_python
+check_shell
+check_workflows
+
+failed=("$logs"/*)
+[[ -e ${failed[0]} ]] || {
+  echo "All checks passed."
+  exit 0
+}
+for log in "${failed[@]}"; do
+  printf '\n=== %s\n' "${log##*/}"
+  sed "s|$root/||g" "$log"
+done
+exit 1
