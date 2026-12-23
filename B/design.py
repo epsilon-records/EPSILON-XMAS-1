@@ -1,4 +1,3 @@
-import itertools
 import os
 import uuid
 from math import *
@@ -482,8 +481,8 @@ for x, y in led:
 
 
 def path(*P, w=0.25):
-    for a, b in itertools.pairwise(P):
-        line(a, b, w)
+    for i in range(len(P) - 1):
+        line(P[i], P[i + 1], w)
 
 
 def ring(x, y, r, w=0.2):

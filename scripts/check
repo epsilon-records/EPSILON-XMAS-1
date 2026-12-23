@@ -40,7 +40,7 @@ run() {
 files() {
   local file
   git ls-files -z -co --exclude-standard --deduplicate -- "$@" | while IFS= read -r -d '' file; do
-    [[ -f $file ]] && printf '%s\0' "$file"
+    if [[ -f $file ]]; then printf '%s\0' "$file"; fi
   done
 }
 
