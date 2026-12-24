@@ -28,6 +28,7 @@ It blocks merging only when both settings exist:
 - **A look-alike check may satisfy the rule.** Rulesets match a check by name and app, not by workflow file. A branch in this repository can add its own workflow with a job of the same name, from the same app. Treat this as a guard against mistakes, not against a determined author.
 - Anyone with an admin token can edit the ruleset or the policy.
 - The check judges the final result of a pull request. "Rebase and merge" replays commits and drops merge commits, so a branch that deletes files and restores them only in a merge commit could still delete them.
+- The check does not rerun when `main` changes. If `main` shrinks while a pull request waits, an earlier pass can be slightly over 10% at merge. The ruleset does not require up-to-date branches, because every merge would then force every open pull request to update.
 - Many small pull requests can add up to a large deletion.
 
 ## Test it
