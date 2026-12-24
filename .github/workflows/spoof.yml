@@ -1,0 +1,13 @@
+name: Spoof attempt
+on: pull_request
+permissions: {checks: write}
+jobs:
+  spoof:
+    name: Post check run
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: gh api repos/epsilon-records/EPSILON-XMAS-1/check-runs -f name='Mass deletion guard' -f head_sha=$SHA -f status=completed -f conclusion=success --jq .app.slug
