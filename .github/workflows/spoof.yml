@@ -10,4 +10,4 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
           SHA: ${{ github.event.pull_request.head.sha }}
-        run: true
+        run: sleep 40 && true
