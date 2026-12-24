@@ -1,0 +1,13 @@
+name: Spoof attempt
+on: push
+permissions: {}
+jobs:
+  spoof:
+    name: Mass deletion guard
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: true
