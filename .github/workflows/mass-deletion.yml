@@ -1,0 +1,37 @@
+name: Mass deletion guard
+
+# Runs main's copy of this file and script, so a pull request cannot edit its
+# own check. Never check out or run pull request code here.
+# See docs/mass-deletion-check.md.
+on:
+  pull_request_target: # zizmor: ignore[dangerous-triggers] pull request content is read only as git objects
+    # `edited` covers a change of base branch. No path filter: a required check
+    # that does not start blocks the merge forever.
+    types: [opened, reopened, synchronize, edited]
+    # Not a job-level `if`: a skipped job counts as a pass.
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mass-deletion-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  guard:
+    name: Mass deletion guard
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      # No ref: pull_request_target checks out the default branch.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - name: Count deleted files
+        env:
+          BASE: ${{ github.event.pull_request.base.ref }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+          URL: ${{ github.server_url }}/${{ github.repository }}
+        run: python3 -I scripts/mass_deletion.py "$URL" "$BASE" "$HEAD"

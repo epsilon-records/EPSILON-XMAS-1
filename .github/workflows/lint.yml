@@ -1,10 +1,8 @@
 name: Format, lint and static analysis
 
 on:
+  # No path filter: this check is required, and one that never starts blocks the merge.
   pull_request:
-    paths:
-      - '**'
-      - '!legacy/**'
   push:
     branches: [main]
     paths:

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Every formatter, linter and static analyser, for CI and for you.
+# Every formatter, linter, static analyser and unit test, for CI and for you.
 #
 #   scripts/check          check everything
 #   scripts/check --fix    apply the formatters first
@@ -71,6 +71,7 @@ check_python() {
   run "ruff format" on_files '*.py' -- py ruff format --check
   [[ -z $fix ]] || on_files '*.py' -- py ruff check --fix --quiet
   run "ruff check" on_files '*.py' -- py ruff check
+  run "unit tests" py python -m unittest discover -s scripts
 }
 
 check_shell() {
