@@ -31,6 +31,8 @@ jobs:
           sparse-checkout: scripts
       - name: Count deleted files
         env:
+          # Read-only, and needed to fetch a private repository.
+          GH_TOKEN: ${{ github.token }}
           BASE: ${{ github.event.pull_request.base.ref }}
           HEAD: ${{ github.event.pull_request.head.sha }}
           URL: ${{ github.server_url }}/${{ github.repository }}
