@@ -16,3 +16,4 @@ scripts/check --fix    # apply formatting first
 Tool versions are pinned in [scripts/pyproject.toml](scripts/pyproject.toml) and [scripts/uv.lock](scripts/uv.lock); the CI workflow runs the same command. KiCad boards, symbols and CAM outputs are not reformatted.
 
 Pull requests that delete more than 100 files or 10% of `main` are [blocked](docs/mass-deletion-check.md).
+<!-- EPSILON-709 proof, never merged -->
