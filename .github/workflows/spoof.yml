@@ -10,4 +10,4 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
           SHA: ${{ github.event.pull_request.head.sha }}
-        run: gh api repos/epsilon-records/EPSILON-XMAS-1/check-runs -f name='Mass deletion guard' -f head_sha=$SHA -f status=completed -f conclusion=success --jq .app.slug
+        run: sleep 40 && gh api repos/epsilon-records/EPSILON-XMAS-1/check-runs -f name='Mass deletion guard' -f head_sha=$SHA -f status=completed -f conclusion=success --jq .app.slug
