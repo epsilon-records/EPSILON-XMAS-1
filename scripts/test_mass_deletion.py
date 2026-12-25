@@ -1,11 +1,15 @@
 """Tests for mass_deletion.py, against real throwaway git repositories."""
 
+import base64
 import contextlib
+import http.server
 import io
 import subprocess
 import tempfile
+import threading
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import mass_deletion as guard
 
@@ -29,6 +33,43 @@ class Limits(unittest.TestCase):
         for deleted, total, blocked in cases:
             with self.subTest(deleted=deleted, total=total):
                 self.assertIs(guard.too_many(deleted, total), blocked)
+
+
+class SignIn(unittest.TestCase):
+    def test_token_reaches_the_server_and_nowhere_else(self):
+        received = []
+
+        class Refuse(http.server.BaseHTTPRequestHandler):
+            def do_GET(self):
+                received.append(self.headers["Authorization"])
+                self.send_error(403)
+
+            def log_message(self, *_):
+                pass
+
+        server = http.server.HTTPServer(("127.0.0.1", 0), Refuse)
+        self.addCleanup(server.server_close)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.shutdown)
+        url = f"http://127.0.0.1:{server.server_port}/owner/repo"
+        secret = base64.b64encode(b"x-access-token:not-a-real-token").decode()
+        with (
+            tempfile.TemporaryDirectory() as repo,
+            mock.patch.dict("os.environ", GH_TOKEN="not-a-real-token"),
+            self.assertRaises(subprocess.CalledProcessError) as failure,
+        ):
+            try:
+                guard.fetch(repo, url, "main", "0" * 40)
+            finally:
+                config = (Path(repo) / "config").read_text()
+        self.assertEqual(received, [f"Basic {secret}"])
+        for text in (config, str(failure.exception)):
+            self.assertNotIn(secret, text)
+            self.assertNotIn("not-a-real-token", text)
+
+    def test_no_token_means_no_sign_in(self):
+        with mock.patch.dict("os.environ", GH_TOKEN=""):
+            self.assertEqual(guard.sign_in("https://github.com/owner/repo"), {})
 
 
 class Repository(unittest.TestCase):
